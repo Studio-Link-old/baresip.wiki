@@ -1,4 +1,4 @@
-# Studio Connect Baresip Patches
+# Studio Link Baresip Patches
 
 Please don`t checkout branches, we are rebaseing the patches sometimes with:
 
